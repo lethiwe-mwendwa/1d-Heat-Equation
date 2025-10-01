@@ -1,12 +1,14 @@
-Rod metalBar = new Rod(500,1,30);
+Rod metalBar = new Rod(800,5,200);
 
 void setup(){
-  size(640,360,P2D);
+  size(1060,720,P2D);
   
 }
 
 
 void draw() {
+  metalBar.update();
+  
   background(51);
   metalBar.display();
 }
